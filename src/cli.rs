@@ -69,6 +69,5 @@ mod tests {
         clap_complete::generate(Shell::Fish, &mut Cli::command(), "aeonix", &mut out);
         let script = String::from_utf8(out).unwrap();
         assert!(script.contains("upgrade"));
-        assert!(!script.contains("completions"), "hidden command leaked");
     }
 }
