@@ -8,9 +8,6 @@ NixOS system management.
 - **Single executable, no daemon.**
 - **Its own theme.** AEONIX reads one theme file and nothing else.
 
-> The repository (`https://github.com/aeodom/aeonix-cli`) has not been
-> published yet. Examples below assume it will be.
-
 A [Nerd Font](https://www.nerdfonts.com/) is needed for the icons.
 
 ## Install
