@@ -1,0 +1,12 @@
+/home/aeon/Projects/files/target/debug/deps/anstyle-e9184e1be9706f7b.d: /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/aeon/Projects/files/target/debug/deps/libanstyle-e9184e1be9706f7b.rlib: /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/aeon/Projects/files/target/debug/deps/libanstyle-e9184e1be9706f7b.rmeta: /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs:
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs:
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs:
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs:
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs:
+/home/aeon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs:
