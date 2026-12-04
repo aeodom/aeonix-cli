@@ -1,0 +1,32 @@
+[package]
+name = "aeonix"
+version = "0.1.0"
+edition = "2021"
+description = "A NixOS-exclusive CLI/TUI for system information, resource monitoring and system management"
+repository = "https://github.com/aeodom/aeonix-cli"
+rust-version = "1.80"
+
+[features]
+default = ["fetch", "stats", "helper"]
+fetch = []
+stats = []
+# update, upgrade, build, boot, test, clean, blast
+helper = []
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+color-eyre = "0.6"
+libc = "0.2"
+ratatui = "0.29"
+crossterm = "0.28"
+serde = { version = "1", features = ["derive"] }
+sysinfo = "0.33"
+tokio = { version = "1", features = ["rt", "macros", "process", "sync", "time", "signal", "io-util"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
