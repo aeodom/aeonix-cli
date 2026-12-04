@@ -1,4 +1,5 @@
 use clap::{Parser, Subcommand};
+use clap_complete::Shell;
 
 #[derive(Debug, Parser)]
 #[command(name = "aeonix", version, about)]
@@ -11,6 +12,12 @@ pub struct Cli {
 /// (the NixOS management commands).
 #[derive(Debug, Subcommand)]
 pub enum Command {
+    /// Print a shell completion script (fish, bash, zsh, ...)
+    #[command(hide = true)]
+    Completions {
+        /// The shell to generate completions for
+        shell: Shell,
+    },
     /// Show system information
     #[cfg(feature = "fetch")]
     Fetch,
@@ -43,4 +50,25 @@ pub enum Command {
     /// Collect garbage and delete old generations (`nix-collect-garbage -d`)
     #[cfg(feature = "helper")]
     Blast,
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use clap::CommandFactory;
+
+    #[test]
+    fn cli_definition_is_valid() {
+        Cli::command().debug_assert();
+    }
+
+    #[cfg(feature = "helper")]
+    #[test]
+    fn fish_completions_list_subcommands() {
+        let mut out = Vec::new();
+        clap_complete::generate(Shell::Fish, &mut Cli::command(), "aeonix", &mut out);
+        let script = String::from_utf8(out).unwrap();
+        assert!(script.contains("upgrade"));
+        assert!(!script.contains("completions"), "hidden command leaked");
+    }
 }

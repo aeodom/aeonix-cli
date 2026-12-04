@@ -1,5 +1,7 @@
 { lib
+, stdenv
 , rustPlatform
+, installShellFiles
   # Which parts of AEONIX to compile in. Always one executable, `aeonix`.
 , features ? [ "fetch" "stats" "helper" ]
 }:
@@ -33,10 +35,17 @@ rustPlatform.buildRustPackage {
   buildNoDefaultFeatures = true;
   buildFeatures = features;
 
+  nativeBuildInputs = [ installShellFiles ];
+
   postInstall = ''
     install -Dm644 templates/noctalia/aeonix-theme.toml \
       templates/noctalia/user-templates.example.toml \
       -t $out/share/aeonix/templates/noctalia
+  '' + lib.optionalString (stdenv.buildPlatform.canExecute stdenv.hostPlatform) ''
+    installShellCompletion --cmd aeonix \
+      --bash <($out/bin/aeonix completions bash) \
+      --fish <($out/bin/aeonix completions fish) \
+      --zsh <($out/bin/aeonix completions zsh)
   '';
 
   meta = {

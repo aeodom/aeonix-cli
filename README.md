@@ -170,6 +170,23 @@ the file, AEONIX only reads it, and AEONIX has no runtime connection to Noctalia
 The generated `theme.toml` is overwritten whenever the colour scheme changes,
 so keep manual edits in the template.
 
+## Shell completions
+
+The Nix package installs completions for fish, bash and zsh, and they follow
+the parts you enabled (a `fetch`-only build only completes `fetch`). NixOS
+loads them when your shell is enabled in your config, for example
+`programs.fish.enable = true;`. Open a new shell after rebuilding.
+
+To try them without rebuilding, or for other shells:
+
+```
+aeonix completions fish | source                      # current fish session
+aeonix completions fish > ~/.config/fish/completions/aeonix.fish
+```
+
+`aeonix completions <shell>` is hidden from `--help`. Flake input names are
+not completed after `update --flake`.
+
 ## Logging
 
 Off by default. `AEONIX_LOG=debug aeonix ...` writes to

@@ -34,7 +34,7 @@ mod util;
 
 use std::path::Path;
 
-use clap::Parser;
+use clap::{CommandFactory, Parser};
 use color_eyre::eyre::{bail, Result};
 
 use cli::{Cli, Command};
@@ -47,10 +47,19 @@ async fn main() -> Result<()> {
     terminal::install_hooks()?;
     let cli = Cli::parse();
     logging::init();
+
+    // Handled before the NixOS check: the package build runs this in a
+    // sandbox that is not NixOS.
+    if let Command::Completions { shell } = &cli.command {
+        clap_complete::generate(*shell, &mut Cli::command(), "aeonix", &mut std::io::stdout());
+        return Ok(());
+    }
+
     ensure_nixos()?;
     tracing::debug!(command = ?cli.command, "starting");
 
     match cli.command {
+        Command::Completions { .. } => Ok(()), // handled above
         #[cfg(feature = "fetch")]
         Command::Fetch => fetch::run(Theme::load()).await,
         #[cfg(feature = "stats")]
