@@ -1,0 +1,16 @@
+# AEONIX theme generated from the Noctalia palette (one-way: Noctalia writes
+# this file, AEONIX only ever reads it and never talks to Noctalia).
+#
+# success and warning are fixed colours because Material palettes have no
+# green or yellow role. Edit them here if you want different ones.
+
+[colors]
+primary = "{{colors.primary.default.hex}}"
+secondary = "{{colors.secondary.default.hex}}"
+background = "{{colors.background.default.hex}}"
+foreground = "{{colors.on_background.default.hex}}"
+muted = "{{colors.outline.default.hex}}"
+success = "#a6e3a1"
+error = "{{colors.error.default.hex}}"
+warning = "#f9e2af"
+active = "{{colors.tertiary.default.hex}}"

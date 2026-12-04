@@ -1,0 +1,12 @@
+# Add this to ~/.config/noctalia/user-templates.toml
+# (enable it first: Settings -> Color Scheme -> Templates -> Advanced -> User templates)
+#
+# Point input_path at a copy of aeonix-theme.toml. Noctalia then regenerates
+# AEONIX's theme file every time the colour scheme changes. That file is
+# overwritten each time, so keep manual edits in the template instead.
+
+[config]
+
+[templates.aeonix]
+input_path = "~/.config/noctalia/templates/aeonix-theme.toml"
+output_path = "~/.config/aeonix/theme.toml"
